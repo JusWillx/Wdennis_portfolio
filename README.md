@@ -1,0 +1,29 @@
+# AI 101 Portfolio Update — William Dennis
+
+This is a **portfolio update**, prepared for the existing GitHub repository [JusWillx/Wdennis_portfolio](https://github.com/JusWillx/Wdennis_portfolio). It keeps the dark cybersecurity résumé theme and adds a featured game, AI 101 case studies, accessible navigation, résumé bullets, and the final reflection text. It has not been published by ChatGPT.
+
+## Upload to GitHub (no terminal)
+1. Extract this ZIP on your computer.
+2. Open [your existing portfolio repo](https://github.com/JusWillx/Wdennis_portfolio).
+3. Choose **Add file → Upload files**, upload the new `index.html` and the entire `media/` folder, replacing the existing `index.html`. **Do not upload the ZIP, `README.md`, or private notes unless you want them public.**
+4. Commit. If GitHub Pages is not configured, use Settings → Pages → Deploy from a branch → `main` → `/(root)`.
+5. Test the published URL at `https://juswillx.github.io/Wdennis_portfolio/` (URL is based on your repository name; check Pages settings for the actual URL). Hard-refresh if you see the old version.
+
+## Features and rubric mapping
+- Featured Cyber Survivor game with **Play it** link, **real 30-second MP4 gameplay capture of V16**, and **262-word case study** showing GDD → 12 agent tasks → one-shot V1 → playtesting → V16. The recording shows actual browser gameplay with automated keyboard input.
+- Four AI 101 project entries: Cyber Survivor, VRT Garage, Alvernia Track & Field Records Hub, and Haiti from Above. Non-game projects each have a linked case study of over 100 words, an AI Use paragraph, a "next" idea, and an original illustrative SVG thumbnail.
+- About and AI Use statement (148 words), five proposed résumé bullets, a 347-word final reflection, accessibility improvements, and a visible change log.
+- Existing portfolio résumé focus: internship, loaner manager experience, Wazuh, payroll database, education and skills.
+
+## IMPORTANT: What you must personally finish
+1. **Final reflection:** A complete AI-assisted reflection is included on the page and in `FINAL_REFLECTION.md`. Review it for accuracy, adjust to your own voice, and ensure it meets your instructor's requirement that you write the final reflection yourself.
+2. **Peer review:** Trade portfolio links with a real classmate and run Prompt 15. Get the classmate's real comments, apply at least **two changes they suggested**, and replace both **pending** entries in the Peer Review section with actual comments and fixes. Do not claim this was completed before it is.
+3. **Live verification:** After GitHub publishing, open the published site on phone and laptop, check all external links, watch the gameplay recording, use Tab/Enter to navigate, and inspect alt text. The Alvernia and Haiti links open GitHub repositories because those projects' public demo deployments have not been verified.
+4. **Personal information:** Review all public content and remove anything you don't want online. The updated page does not display your phone number or personal email; your old repository version did.
+5. **Project accuracy:** Confirm that project descriptions match your latest work and that you agree with each résumé bullet.
+
+## Source and integrity notes
+The project descriptions are based on the user's GitHub repos and associated project notes. The four SVG thumbnails are original illustrative graphics, not screenshots. The game clip was recorded directly from the user's V16 HTML game using browser automation. No classmate feedback or invented pass/fail results are included.
+
+## Canvas submission
+Submit the actual **published portfolio URL**, a short change log (see `CHANGELOG.md`, then add true peer-review fixes), and the reviewed final reflection (also available in `FINAL_REFLECTION.md`), pasted in Canvas or linked on the live portfolio.
