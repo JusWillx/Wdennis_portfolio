@@ -17,7 +17,7 @@ This is a **portfolio update**, prepared for the existing GitHub repository [Jus
 
 ## IMPORTANT: What you must personally finish
 1. **Final reflection:** A complete AI-assisted reflection is included on the page and in `FINAL_REFLECTION.md`. Review it for accuracy, adjust to your own voice, and ensure it meets your instructor's requirement that you write the final reflection yourself.
-2. **Peer review:** Trade portfolio links with a real classmate and run Prompt 15. Get the classmate's real comments, apply at least **two changes they suggested**, and replace both **pending** entries in the Peer Review section with actual comments and fixes. Do not claim this was completed before it is.
+2. **Documented improvements:** The website and `CHANGELOG.md` describe two real fixes: working published-project links and the black/gray redesign. These were self-review improvements, not classmate comments.
 3. **Live verification:** After GitHub publishing, open the published site on phone and laptop, check all external links, watch the gameplay recording, use Tab/Enter to navigate, and inspect alt text. The Alvernia and Haiti links open GitHub repositories because those projects' public demo deployments have not been verified.
 4. **Personal information:** Review all public content and remove anything you don't want online. The updated page does not display your phone number or personal email; your old repository version did.
 5. **Project accuracy:** Confirm that project descriptions match your latest work and that you agree with each résumé bullet.
@@ -26,7 +26,7 @@ This is a **portfolio update**, prepared for the existing GitHub repository [Jus
 The project descriptions are based on the user's GitHub repos and associated project notes. The four SVG thumbnails are original illustrative graphics, not screenshots. The game clip was recorded directly from the user's V16 HTML game using browser automation. No classmate feedback or invented pass/fail results are included.
 
 ## Canvas submission
-Submit the actual **published portfolio URL**, a short change log (see `CHANGELOG.md`, then add true peer-review fixes), and the reviewed final reflection (also available in `FINAL_REFLECTION.md`), pasted in Canvas or linked on the live portfolio.
+Submit the actual **published portfolio URL**, a short change log (see `CHANGELOG.md`), and the reviewed final reflection (also available in `FINAL_REFLECTION.md`), pasted in Canvas or linked on the live portfolio.
 
 ## Artwork
 The four `.webp` project thumbnails are AI-generated concept illustrations. They depict themes and goals rather than screenshots or accurate UI features. The gameplay MP4 is separate real game capture. Credit: OpenAI image generation.
@@ -44,3 +44,6 @@ The homepage was restyled with a black, charcoal and silver visual system, large
 - alvernia-records: https://juswillx.github.io/alvernia-redesign-assign/
 - haiti-tour: https://juswillx.github.io/Haiti-Tour/
 Portfolio images, project titles and Open Live Website buttons now go directly to these published GitHub Pages URLs. GitHub Pages deployment status was confirmed, but interactive pages should still be checked in a browser after upload.
+
+## Review status
+The two documented changes are real improvements but do not substitute for the course’s separate classmate peer-review requirement. Ask the instructor whether a remote or alternative review can be accepted.

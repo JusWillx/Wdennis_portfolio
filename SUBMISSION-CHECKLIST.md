@@ -10,7 +10,8 @@
 - [ ] Publish updated `index.html` plus `media/` to **Wdennis_portfolio**
 - [ ] Confirm published URL, links, video, mobile and keyboard access
 - [ ] Rewrite and personalize final reflection in your own voice
-- [ ] Get classmate peer review, apply two suggested fixes, document in change log
-- [ ] Submit portfolio URL, change log with real peer fixes, and personal reflection in Canvas
+- [x] Document two completed portfolio fixes in the change log (links and black/gray redesign)
+- [ ] Classmate peer review remains a separate course requirement; ask instructor about an alternative if unavailable
+- [ ] Submit portfolio URL, change log with two actual portfolio fixes, and personal reflection in Canvas
 
 - [x] Full final reflection included on site and in `FINAL_REFLECTION.md` (review and personalize before submitting).

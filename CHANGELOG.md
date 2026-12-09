@@ -1,36 +1,24 @@
 # AI 101 Final Portfolio — Change Log
 
-## Changes prepared in this update
-- Added Cyber Survivor as the featured project, including a playable link, real 30-second V16 gameplay recording, and a 262-word case study about its development pipeline.
-- Added three additional AI 101 project case studies: VRT Garage, Alvernia Track & Field Records Hub, and Haiti from Above.
-- Added four original illustrative SVG thumbnails, appropriate alt text, and publicly accessible project/source links.
-- Added About & Responsible AI Use statement (148 words) and five draft résumé bullets.
-- Added an AI-assisted reflection draft (359 words) that must be personalized by the student.
-- Added responsive layout, focus-visible indicators, skip navigation, and reduced-motion handling.
-- Preserved major original portfolio background: internships, education, certifications, prior technical projects, and skills.
+## Portfolio content
+- Featured **Cyber Survivor** with a live Play it link, 30-second game clip, development pipeline, and game case study.
+- Added **VRT Garage**, **Alvernia Track & Field Records Hub**, and **Haiti from Above**, with descriptions, project artwork, published links, AI-use explanations, and next steps.
+- Added an About / Responsible AI Use statement, five AI-work résumé bullets, and the final reflection on the site and in `FINAL_REFLECTION.md`.
+- Preserved existing cybersecurity experience, education, certifications, and technical projects.
 
-## Peer review — still outstanding
-- **Fix 1:** Classmate comment: [actual comment]. Change I made: [actual change]. Evidence: [screenshot / link].
-- **Fix 2:** Classmate comment: [actual comment]. Change I made: [actual change]. Evidence: [screenshot / link].
+## Two real fixes completed
 
-**Do not submit the peer-review section as completed until a real classmate provides feedback and at least two resulting changes are made.**
+### 1. Project links — corrected navigation
+**Before:** Project artwork and some links navigated within the portfolio or to source repositories rather than directly to a live project.
 
-## Final reflection update
-- Replaced the preliminary reflection on the portfolio page with the complete 347-word AI 101 final reflection.
-- Added `FINAL_REFLECTION.md` for easier copying into Canvas.
-- Classmate review and the two resulting improvements remain **pending** until actual feedback is collected.
+**After:** The project images, headings, and Open Live Website controls now target the published GitHub Pages addresses for Cyber Survivor, VRT Garage, Alvernia Records, and Haiti from Above. Source code is available separately.
 
-## Visual update (December 9, 2026)
-- Replaced four original SVG thumbnail illustrations with generated project-specific WebP artwork for Cyber Survivor, VRT Garage, the Alvernia Records Hub, and Haiti from Above.
-- Used the Cyber Survivor artwork as the real gameplay video poster, while keeping its original 30-second recording.
-- Added accurate alt text and clarified that AI-generated imagery is illustrative, not an actual application screenshot.
-- These are portfolio presentation improvements, not fabricated peer-review fixes. Classmate review remains outstanding.
+### 2. Black-and-gray redesign — improved visual clarity
+**Before:** The older portfolio used a blue-heavy visual palette and project pictures were not prominently displayed.
 
-## Black / gray layout redesign
-- Replaced the previous blue-heavy palette with black, graphite, charcoal and silver.
-- Enlarged hero typography and sharpened visual hierarchy.
-- Reworked project artwork cards, action buttons, navigation, spacing and mobile breakpoints.
-- Preserved all existing case studies, clips, reflection, résumé bullets and honest peer-review status.
+**After:** Updated to black, charcoal and silver; improved headline hierarchy, cards, spacing, visible focus states, image alt text, and responsive project layouts. Replaced generic SVG illustration placeholders with four project-specific WebP artworks.
 
-## Project website link fix (December 9, 2026)
-Replaced portfolio-anchor links on all four project image tiles with direct GitHub Pages links. Each project card image, heading, and primary Open Live Website button also opens the correct deployed URL. Preserved separate GitHub source links. Confirmed successful GitHub Pages deployment workflow histories for all four project repositories; manual click testing on the updated live portfolio is still needed after publishing.
+## Verification and limitations
+- Verified that the updated HTML contains links to the four published project addresses; the corresponding GitHub repositories have successful Pages deployment histories.
+- Before submitting, test the new portfolio after publishing, on a desktop and phone, and confirm each link and the gameplay video works.
+- These fixes resulted from self-review and user-identified issues. **They are not represented as classmate peer-review feedback.** Classmate review is a separate rubric requirement that remains unmet.
