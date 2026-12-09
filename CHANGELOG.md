@@ -19,3 +19,9 @@
 - Replaced the preliminary reflection on the portfolio page with the complete 347-word AI 101 final reflection.
 - Added `FINAL_REFLECTION.md` for easier copying into Canvas.
 - Classmate review and the two resulting improvements remain **pending** until actual feedback is collected.
+
+## Visual update (December 9, 2026)
+- Replaced four original SVG thumbnail illustrations with generated project-specific WebP artwork for Cyber Survivor, VRT Garage, the Alvernia Records Hub, and Haiti from Above.
+- Used the Cyber Survivor artwork as the real gameplay video poster, while keeping its original 30-second recording.
+- Added accurate alt text and clarified that AI-generated imagery is illustrative, not an actual application screenshot.
+- These are portfolio presentation improvements, not fabricated peer-review fixes. Classmate review remains outstanding.

@@ -27,3 +27,9 @@ The project descriptions are based on the user's GitHub repos and associated pro
 
 ## Canvas submission
 Submit the actual **published portfolio URL**, a short change log (see `CHANGELOG.md`, then add true peer-review fixes), and the reviewed final reflection (also available in `FINAL_REFLECTION.md`), pasted in Canvas or linked on the live portfolio.
+
+## Artwork
+The four `.webp` project thumbnails are AI-generated concept illustrations. They depict themes and goals rather than screenshots or accurate UI features. The gameplay MP4 is separate real game capture. Credit: OpenAI image generation.
+
+## Visual homepage update (December 9, 2026)
+A new four-project visual strip is placed immediately below the introduction. It uses all four generated WebP images. The GitHub upload must include `index.html` and `media/` at root. On the published site look for **My AI 101 Projects — Visual Showcase** near the top.
