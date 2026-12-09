@@ -25,3 +25,12 @@
 - Used the Cyber Survivor artwork as the real gameplay video poster, while keeping its original 30-second recording.
 - Added accurate alt text and clarified that AI-generated imagery is illustrative, not an actual application screenshot.
 - These are portfolio presentation improvements, not fabricated peer-review fixes. Classmate review remains outstanding.
+
+## Black / gray layout redesign
+- Replaced the previous blue-heavy palette with black, graphite, charcoal and silver.
+- Enlarged hero typography and sharpened visual hierarchy.
+- Reworked project artwork cards, action buttons, navigation, spacing and mobile breakpoints.
+- Preserved all existing case studies, clips, reflection, résumé bullets and honest peer-review status.
+
+## Project website link fix (December 9, 2026)
+Replaced portfolio-anchor links on all four project image tiles with direct GitHub Pages links. Each project card image, heading, and primary Open Live Website button also opens the correct deployed URL. Preserved separate GitHub source links. Confirmed successful GitHub Pages deployment workflow histories for all four project repositories; manual click testing on the updated live portfolio is still needed after publishing.

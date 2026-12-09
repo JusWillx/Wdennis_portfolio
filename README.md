@@ -33,3 +33,14 @@ The four `.webp` project thumbnails are AI-generated concept illustrations. They
 
 ## Visual homepage update (December 9, 2026)
 A new four-project visual strip is placed immediately below the introduction. It uses all four generated WebP images. The GitHub upload must include `index.html` and `media/` at root. On the published site look for **My AI 101 Projects — Visual Showcase** near the top.
+
+
+## December 2026 black and silver redesign
+The homepage was restyled with a black, charcoal and silver visual system, larger editorial typography, restrained monochrome controls, and a prominent project image gallery. Existing project case studies, source links, video, AI-use disclosure and reflection remain intact.
+
+## Direct live project links (December 2026 update)
+- cyber-survivor: https://juswillx.github.io/Cyber-Survivor/
+- vrt-garage: https://juswillx.github.io/ai101-midterm-project/
+- alvernia-records: https://juswillx.github.io/alvernia-redesign-assign/
+- haiti-tour: https://juswillx.github.io/Haiti-Tour/
+Portfolio images, project titles and Open Live Website buttons now go directly to these published GitHub Pages URLs. GitHub Pages deployment status was confirmed, but interactive pages should still be checked in a browser after upload.

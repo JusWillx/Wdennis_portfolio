@@ -1,1 +1,10 @@
-IMPORTANT: Extract this ZIP first. In GitHub > JusWillx/Wdennis_portfolio > Add file > Upload files, drag BOTH index.html and the entire media folder, making sure GitHub shows media/cyber-survivor.webp, media/vrt-garage.webp, media/alvernia-records.webp, media/haiti-tour.webp, and media/cyber-survivor-gameplay.mp4, then commit. DO NOT upload the ZIP itself. The old SVG files may remain in repo but are no longer referenced by the new index.html. After commit, hard refresh the published site.
+FIX PROJECT WEBSITE LINKS — upload files to your existing portfolio
+
+1. Extract this ZIP.
+2. At https://github.com/JusWillx/Wdennis_portfolio click Add file > Upload files.
+3. Upload the files INSIDE the extracted folder (index.html, media/ and documents), not the ZIP or outer folder. Replace index.html.
+4. Commit changes. Wait for GitHub Actions Pages deployment to complete.
+5. Open https://juswillx.github.io/Wdennis_portfolio/ and hard-refresh Ctrl+Shift+R.
+6. Click the four image tiles in Selected Projects; they should open their published websites in new tabs.
+
+This ZIP was not directly uploaded to GitHub.
