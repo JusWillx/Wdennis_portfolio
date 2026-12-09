@@ -15,15 +15,6 @@ This is a **portfolio update**, prepared for the existing GitHub repository [Jus
 - About and AI Use statement (148 words), five proposed résumé bullets, a 347-word final reflection, accessibility improvements, and a visible change log.
 - Existing portfolio résumé focus: internship, loaner manager experience, Wazuh, payroll database, education and skills.
 
-## IMPORTANT: What you must personally finish
-1. **Final reflection:** A complete AI-assisted reflection is included on the page and in `FINAL_REFLECTION.md`. Review it for accuracy, adjust to your own voice, and ensure it meets your instructor's requirement that you write the final reflection yourself.
-2. **Peer review:** Trade portfolio links with a real classmate and run Prompt 15. Get the classmate's real comments, apply at least **two changes they suggested**, and replace both **pending** entries in the Peer Review section with actual comments and fixes. Do not claim this was completed before it is.
-3. **Live verification:** After GitHub publishing, open the published site on phone and laptop, check all external links, watch the gameplay recording, use Tab/Enter to navigate, and inspect alt text. The Alvernia and Haiti links open GitHub repositories because those projects' public demo deployments have not been verified.
-4. **Personal information:** Review all public content and remove anything you don't want online. The updated page does not display your phone number or personal email; your old repository version did.
-5. **Project accuracy:** Confirm that project descriptions match your latest work and that you agree with each résumé bullet.
-
 ## Source and integrity notes
 The project descriptions are based on the user's GitHub repos and associated project notes. The four SVG thumbnails are original illustrative graphics, not screenshots. The game clip was recorded directly from the user's V16 HTML game using browser automation. No classmate feedback or invented pass/fail results are included.
 
-## Canvas submission
-Submit the actual **published portfolio URL**, a short change log (see `CHANGELOG.md`, then add true peer-review fixes), and the reviewed final reflection (also available in `FINAL_REFLECTION.md`), pasted in Canvas or linked on the live portfolio.
